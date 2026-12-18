@@ -1,18 +1,21 @@
-# 👋 Olá, eu sou o Willian!
+# Olá, eu sou o Willian.
 
-Graduando em **Segurança da Informação** na **Fatec Americana “Ministro Ralph Biasi”**. Minha atuação concentra-se na intersecção entre **segurança cibernética, governança de dados e Inteligência Artificial Generativa (GenAI)**, com ênfase no mapeamento de riscos emergentes e adequação a *frameworks* de conformidade.
+**Tecnólogo em Segurança da Informação** pela **Fatec Americana Ministro Ralph Biasi**. <br/>Minha área de atuação concentra-se na interseção entre **segurança cibernética, governança de dados e Inteligência Artificial Generativa (GenAI)**, com ênfase no mapeamento de riscos emergentes e adequação a *frameworks* de conformidade.
 
 ---
 
 ### 🛠️ Pesquisa e Desenvolvimento Independente
-Os repositórios hospedados neste perfil refletem iniciativas de pesquisa pessoal e experimentação tecnológica. Estes projetos são estritamente independentes e desvinculados das atividades, escopos ou propriedades intelectuais conduzidas em âmbito corporativo. Neste ambiente isolado, exploro a aplicação de *frameworks* de conformidade técnica e governança de LLMs, bem como a experimentação com IA Agêntica, priorizando as seguintes verticais:
+Os repositórios hospedados neste perfil reúnem iniciativas de pesquisa independente e experimentação tecnológica, desenvolvidas em âmbito pessoal e desvinculadas de atividades, projetos ou ativos de propriedade intelectual corporativa. Nesse ambiente, exploro a aplicação de *frameworks* de conformidade técnica e governança de modelos fundacionais (LLM), bem como o desenvolvimento de sistemas de IA agêntica, com foco nas seguintes verticais:
 
-- **BOM (CycloneDX):** Estruturação e rastreabilidade de inventário multidomínio para ampliar a visibilidade sobre a cadeia de suprimentos de IA (*AI Supply Chain*).
-- **Conteinerização (Docker):** Empacotamento e orquestração de serviços e *workloads* por meio de Docker Compose, visando ambientes reprodutíveis e isolados. 
-- **Criptografia Pós-Quântica (PQC):** Aplicação de *Module-Lattice-Based Digital Signature Algorithm* **ML-DSA (CRYSTALS-Dilithium)**, padronizado pelo **NIST** no **FIPS 204**, para assinatura de artefatos de auditoria, estabelecendo uma camada criptográfica para verificação de integridade e rastreabilidade na cadeia de custódia de modelos de IA.
-- **IA Soberana (*On-premise*):** Experimentação com modelos fundacionais de pesos abertos (*open-weight models*) em ambientes locais e isolados, priorizando a execução de *workloads* de IA sem exposição de dados confidenciais a serviços externos.
-
+- **Inventário e Cadeia de Suprimentos (OWASP CycloneDX):** Modelagem e rastreabilidade de artefatos multidomínio (SBOM, HBOM, ML-BOM etc.) para auditoria estática e visibilidade da *AI Supply Chain*.
+- **Conteinerização e Reprodutibilidade:** Empacotamento e orquestração de serviços e *pipelines* com Docker e Docker Compose, provendo isolamento, portabilidade e ambientes reproduzíveis.
+- **Criptografia Pós-Quântica (PQC):** Uso de assinatura digital **ML-DSA** (padronizada pelo **NIST** no **FIPS 204**, derivada de *CRYSTALS-Dilithium*) para integridade, autenticidade e verificação de artefatos de auditoria, com desenho extensível para coassinatura ou atestado por terceira parte — complementado por suporte conceitual/modular a **ML-KEM** (**FIPS 203**, derivada de *CRYSTALS-Kyber*) no encapsulamento de chaves.
+- **IA Soberana e Execução Local:** Avaliação de modelos *open-weights* em infraestrutura local e restrita (incluindo roteamento adaptativo para GPUs de baixa VRAM), priorizando soberania de dados e redução de dependências externas.
+- **Modelos em Nuvem e Arquiteturas Híbridas:** Uso de APIs de LLMs em nuvem (isoladas ou combinadas a execuções locais para roteamento, contingência e *benchmarking*), com foco em governança, fronteiras de dados e controle de acesso.
 ---
+
+
+
 ## 🔬 Projetos em Destaque
 
 **[BOMSenso](https://github.com/williansdb/bomsenso)** · *Framework* Experimental (PoC)
